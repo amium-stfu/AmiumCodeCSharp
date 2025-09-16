@@ -1,0 +1,10 @@
+B:\GitHub\AmiumTools\AmiiumEditor\obj\Debug\net8.0-windows\AmiiumEditor.csproj.AssemblyReference.cache
+B:\GitHub\AmiumTools\AmiiumEditor\obj\Debug\net8.0-windows\AmiiumEditor.csproj.SuggestedBindingRedirects.cache
+B:\GitHub\AmiumTools\AmiiumEditor\obj\Debug\net8.0-windows\AmiiumEditor.dll.config
+B:\GitHub\AmiumTools\AmiiumEditor\obj\Debug\net8.0-windows\MiniCodeStudio.EditorHost.resources
+B:\GitHub\AmiumTools\AmiiumEditor\obj\Debug\net8.0-windows\AmiiumEditor.csproj.GenerateResource.cache
+B:\GitHub\AmiumTools\AmiiumEditor\obj\Debug\net8.0-windows\AmiiumEditor.GeneratedMSBuildEditorConfig.editorconfig
+B:\GitHub\AmiumTools\AmiiumEditor\obj\Debug\net8.0-windows\AmiiumEditor.AssemblyInfoInputs.cache
+B:\GitHub\AmiumTools\AmiiumEditor\obj\Debug\net8.0-windows\AmiiumEditor.AssemblyInfo.cs
+B:\GitHub\AmiumTools\AmiiumEditor\obj\Debug\net8.0-windows\AmiiumEditor.csproj.CoreCompileInputs.cache
+B:\GitHub\AmiumTools\AmiiumEditor\obj\Debug\net8.0-windows\AmiiumEditor.sourcelink.json
